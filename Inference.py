@@ -6,7 +6,7 @@ from pathlib import Path
 from ultralytics import YOLO
 
 # --------------- Config ---------------
-MODEL_PATH      = r"C:\VS Code\RV Univerity\CS3100 IOT\Project\best.pt"
+MODEL_PATH      = r".\best.pt"
 STREAM_URL      = "http://10.32.27.193:81/stream"  # ESP32 stream URL
 IMG_SIZE        = 640
 CONF_THRESH     = 0.35
@@ -18,8 +18,8 @@ DRAW_BOXES      = True
 SNAP_DIR = Path("snapshots"); SNAP_DIR.mkdir(exist_ok=True)
 VIDEO_DIR = Path("videos"); VIDEO_DIR.mkdir(exist_ok=True)
 
-BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8195204038:AAFGy5bu0FyX-5TBns_Qeg0-P_kwefeazLM")
-CHAT_ID   = os.getenv("TELEGRAM_CHAT_ID", "1442216765")
+BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "Bot_token")
+CHAT_ID   = os.getenv("TELEGRAM_CHAT_ID", "Chat_id")
 
 # --------------- Helpers ---------------
 def send_telegram(text, photo_path=None):
