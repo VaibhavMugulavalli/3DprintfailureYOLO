@@ -1,10 +1,10 @@
-# 🧠 ESP32 + YOLO-based 3D Print Failure Detection
+# ESP32 + YOLO-based 3D Print Failure Detection
 
 This project provides a complete **end-to-end real-time monitoring system** for 3D printers using an **ESP32-CAM** (or ESP32 + USB camera) as the video source and a **YOLO-based inference script** running on a PC or laptop. The system can automatically detect print failures (e.g., *spaghetti* or *warping*) and send real-time alerts via **Telegram**, while also saving annotated video sessions locally.
 
 ---
 
-## 🚀 Features
+## Features
 
 * Real-time video streaming from ESP32-CAM over Wi-Fi
 * YOLOv8 inference for detecting print failures (supports multiple classes)
@@ -16,7 +16,7 @@ This project provides a complete **end-to-end real-time monitoring system** for 
 
 ---
 
-## 🧩 Folder Structure
+## Folder Structure
 
 ```
 ├── ESP32-CAM_video.in          # Arduino sketch for ESP32-CAM video stream
@@ -27,7 +27,7 @@ This project provides a complete **end-to-end real-time monitoring system** for 
 
 ---
 
-## 🧰 Requirements
+## Requirements
 
 ### Hardware
 
@@ -78,7 +78,7 @@ pip install torch torchvision torchaudio --index-url https://download.pytorch.or
 
 ---
 
-## 💻 Python Inference Script
+## Python Inference Script
 
 1. Update configuration in `esp32_inference.py`:
 
@@ -105,17 +105,17 @@ pip install torch torchvision torchaudio --index-url https://download.pytorch.or
 
 ---
 
-## 🔔 Telegram Alerts Example
+## Telegram Alerts Example
 
 When a failure is detected, a message like this is sent automatically:
 
-> ⚠️ 3D print failure detected at 2025-11-03_22:15:34 (confirmed 8/8 frames)
+>  3D print failure detected at 2025-11-03_22:15:34 (confirmed 8/8 frames)
 
 The Telegram bot also sends a snapshot image from the print feed.
 
 ---
 
-## 🧠 Model Training Notes
+##  Model Training Notes
 
 * Dataset created using **Roboflow**
 * Classes used:
